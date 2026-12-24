@@ -73,14 +73,13 @@ with st.sidebar:
 
     st.divider()
 
-    # Gemini API Key Setup
-    st.subheader("🔑 Gemini AI Setup")
-    gemini_key = st.text_input("Google Gemini API Key:", type="password", placeholder="AIzaSy...")
+    st.subheader("🔑 Gemini AI Status")
+    gemini_key = st.secrets.get("GEMINI_API_KEY", "")
     if gemini_key:
         st.success("Gemini AI Connected! 🤖✅")
     else:
+        gemini_key = st.text_input("Google Gemini API Key:", type="password", placeholder="AIzaSy...")
         st.info("💡 Smart Demo Mode Active")
-
 # --- MAIN SCREEN ---
 st.title("Karachi Ka Safar Saathi 🚌✨")
 st.markdown("**Karachi ke rozana safar karne walon ka humsafar** — *Kiraya 💰, Waqt ⏱️, Live Traffic Alerts 🚨 aur Urdu AI 🤖*")
