@@ -6,7 +6,7 @@
 ## 🌟 Overview
 Every day, millions of commuters in Karachi face uncertainty regarding public transport routes, fare comparisons, bus overcrowding, and sudden traffic bottlenecks. **Karachi Ka Safar Saathi** is an Object-Oriented Python & Streamlit web application designed to help daily travelers plan smarter, cheaper, and faster commutes across the city.
 
-🔗 **Live Demo:** [safar-saathi-karachi.streamlit.app](https://streamlit.app)
+🔗 **Live Demo:** https://safar-saathi-karachi.streamlit.app/
 
 ---
 
