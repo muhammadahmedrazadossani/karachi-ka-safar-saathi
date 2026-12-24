@@ -81,7 +81,7 @@ with st.sidebar:
         gemini_key = st.text_input("Google Gemini API Key:", type="password", placeholder="AIzaSy...")
         st.info("💡 Smart Demo Mode Active")
 # --- MAIN SCREEN ---
-st.title("Karachi Ka Safar Saathi 🚌✨")
+st.title("Safar Saathi - Smart Transportation 🚌✨")
 st.markdown("**Karachi ke rozana safar karne walon ka humsafar** — *Kiraya 💰, Waqt ⏱️, Live Traffic Alerts 🚨 aur Urdu AI 🤖*")
 
 # Quick Stats Bar
