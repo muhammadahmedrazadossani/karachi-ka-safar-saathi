@@ -124,7 +124,8 @@ with tab1:
             c1, c2, c3 = st.columns(3)
             c1.info(f"**💰 Sabse Sasta**\n\n{options[0]['Fare']}")
             c2.warning(f"**⏱️ Andazan Waqt**\n\n{options[0]['Time']}")
-            c3.success(f"**📏 Faasla**\n\n{options[0]['Distance']}")
+            c3.success(f"**📏 Faasla**\n\n{options[0].get('Distance', '~15 km')}")
+
 
             # Detailed Comparison Table
             st.table(options)
