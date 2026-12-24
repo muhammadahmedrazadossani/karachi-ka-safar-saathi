@@ -1,9 +1,6 @@
 # Karachi Ka Safar Saathi 🚌✨
 
 **Karachi's Daily Commuter Helper** — *Built for **CodeStorm (Hack Day Karachi)** under the **Moving the City** track.*
-
-[![Streamlit App](https://streamlit.io)](https://streamlit.app)
-
 ---
 
 ## 🌟 Overview
